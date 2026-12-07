@@ -98,7 +98,7 @@ repos:
       - id: nbstripout
   # shfmt hook for formatting shell scripts
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: "v3.14.1-1"
+    rev: "v3.15.0-1"
     hooks:
       - id: shfmt
         name: shfmt
@@ -143,7 +143,7 @@ repos:
       - id: checkmake
   # SQLFluff for linting and fixing SQL files
   - repo: https://github.com/sqlfluff/sqlfluff
-    rev: "4.5.0"
+    rev: "4.6.0"
     hooks:
       - id: sqlfluff-lint
       - id: sqlfluff-fix
@@ -154,7 +154,7 @@ repos:
       - id: rubocop
   # Terraform-py for formatting and validating Terraform files
   - repo: https://github.com/AleksaC/terraform-py
-    rev: "v1.17.2"
+    rev: "v1.17.3"
     hooks:
       - id: tf-fmt
       - id: tf-validate
