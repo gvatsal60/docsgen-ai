@@ -8,7 +8,7 @@
 boto3>=1.44.19  # Amazon Bedrock
 cryptography>=50.0.2  # first release without known CVEs at time of writing
 httpx>=0.29.0
-lxml>=6.2.0
+lxml>=6.2.1
 mcp>=2.3.0,<3
 openpyxl>=3.1.5
 pandas>=3.1.2
