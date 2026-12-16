@@ -5,7 +5,7 @@
 # Optional providers - install as needed:
 #   pip install "strands-agents[mistral]"  /  "strands-agents[writer]"  /  "strands-agents[llamaapi]"
 
-boto3>=1.44.19  # Amazon Bedrock
+boto3>=1.44.23  # Amazon Bedrock
 cryptography>=51.0.1  # first release without known CVEs at time of writing
 httpx>=0.29.0
 lxml>=6.2.1
